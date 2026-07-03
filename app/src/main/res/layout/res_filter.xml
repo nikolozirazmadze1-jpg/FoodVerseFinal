@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/tvFilterTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="აირჩიე ქალაქი ფილტრაციისთვის"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_main"
+        android:layout_marginBottom="16dp"
+        android:layout_gravity="center_horizontal"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:scrollbars="vertical">
+
+        <RadioGroup
+            android:id="@+id/rgCities"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton android:id="@+id/rbAll" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ყველა ქალაქი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbTbilisi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="თბილისი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbBatumi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ბათუმი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbTelavi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="თელავი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbKutaisi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ქუთაისი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbSignagi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="სიღნაღი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbMtskheta" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="მცხეთა" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbAkhaltsikhe" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ახალციხე" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbKvareli" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ყვარელი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbStepantsminda" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="სტეფანწმინდა" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbTskaltubo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="წყალტუბო" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbGori" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="გორი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbMestia" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="მესტია" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbGudauri" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="გუდაური" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbAnaklia" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ანაკლია" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbBorjomi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ბორჯომი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbPoti" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ფოთი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbMartvili" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="მარტვილი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbZugdidi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ზუგდიდი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbAmbrolauri" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ამბროლაური" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbOzurgeti" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ოზურგეთი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbTsageri" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ცაგერი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbRustavi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="რუსთავი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbKhashuri" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ხაშური" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbSurami" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="სურამი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbUreki" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ურეკი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+            <RadioButton android:id="@+id/rbKobuleti" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ქობულეთი" android:textSize="16sp" android:buttonTint="@color/purple_main"/>
+
+        </RadioGroup>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

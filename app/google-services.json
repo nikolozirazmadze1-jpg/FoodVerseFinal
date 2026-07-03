@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686593619728",
+    "project_id": "foodverse-bcb8b",
+    "storage_bucket": "foodverse-bcb8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686593619728:android:f779466a8004a6bedd9795",
+        "android_client_info": {
+          "package_name": "com.example.foodverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYoKoJOCpIRsej10arS0MuxV6aKWECLdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
