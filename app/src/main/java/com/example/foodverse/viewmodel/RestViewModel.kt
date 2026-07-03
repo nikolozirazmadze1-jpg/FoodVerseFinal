@@ -35,7 +35,6 @@ class RestViewModel : ViewModel() {
             }
 
             override fun onCancelled(error: DatabaseError) {
-                // შეცდომის დამუშავება
             }
         })
     }

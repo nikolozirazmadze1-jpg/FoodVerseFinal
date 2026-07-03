@@ -14,7 +14,6 @@ class FavoritesFragment : Fragment() {
 
     private var _binding: FragmentFavoritesBinding? = null
     private val binding get() = _binding!!
-
     private lateinit var viewModel: RestViewModel
     private lateinit var restAdapter: RestAdapter
 
@@ -29,7 +28,6 @@ class FavoritesFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        // ვიყენებთ იგივე ViewModel-ს, რადგან მონაცემები ერთი და იგივე ბაზიდან მოდის
         viewModel = ViewModelProvider(this)[RestViewModel::class.java]
 
         setupRecyclerView()
@@ -37,13 +35,12 @@ class FavoritesFragment : Fragment() {
     }
 
     private fun setupRecyclerView() {
-        // ადაპტერს გადავცემთ კლიკებსაც, რომ ფავორიტების გვერდიდანვე შეეძლოს მომხმარებელს გულის მოხსნა
         restAdapter = RestAdapter(emptyList(),
             onFavoriteClick = { clickedRestaurant ->
                 viewModel.toggleFavorite(clickedRestaurant)
             },
             onItemClick = {
-                // თუ გინდა აქაც გახსნას რეიტინგის დიალოგი, შეგიძლია მოგვიანებით ჩაწერო
+
             }
         )
 
@@ -55,7 +52,7 @@ class FavoritesFragment : Fragment() {
 
     private fun observeViewModel() {
         viewModel.restaurants.observe(viewLifecycleOwner) { restaurantList ->
-            // აი აქ ხდება მთელი ჯადოქრობა: სიიდან ვტოვებთ მხოლოდ მონიშნულებს
+
             val favoriteRestaurants = restaurantList.filter { it.isFavorite }
             restAdapter.updateData(favoriteRestaurants)
         }

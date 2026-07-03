@@ -65,7 +65,6 @@ class HomeFragment : Fragment() {
 
     private fun showFilterCityDialog() {
         val dialog = BottomSheetDialog(requireContext())
-        // ვიყენებთ View Binding-ს დიალოგისთვის!
         val dialogBinding = ResFilterBinding.inflate(layoutInflater)
         dialog.setContentView(dialogBinding.root)
 
@@ -153,7 +152,6 @@ class HomeFragment : Fragment() {
 
     private fun showRatingDialog(restaurant: Restaurant) {
         val dialog = BottomSheetDialog(requireContext())
-        // აქაც ვიყენებთ რეიტინგის დიალოგის View Binding-ს!
         val dialogBinding = ResRatingBinding.inflate(layoutInflater)
         dialog.setContentView(dialogBinding.root)
 

@@ -29,7 +29,7 @@ class RestAdapter(
         binding.tvRestaurantCity.text = restaurant.city
         binding.tvRestaurantRating.text = "★ ${restaurant.rating}"
 
-        // თუ მომხმარებელს შეფასებული აქვს (ანუ მეტია 0-ზე), გამოვაჩინოთ მისი იისფერი რეიტინგიც
+
         if (restaurant.myRating > 0) {
             binding.tvMyRating.text = "ჩემი: ${restaurant.myRating} ★"
             binding.tvMyRating.visibility = View.VISIBLE

@@ -16,7 +16,6 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // აი აქ პროგრამულად ვუცვლით ქვედა ბარის პირველ იკონკას შენი ახალი იკონკით!
         val menu = binding.bottomNavigation.menu
         val homeItem = menu.findItem(R.id.nav_home)
         if (homeItem != null) {
@@ -25,12 +24,12 @@ class MainActivity : AppCompatActivity() {
             menu.getItem(0).setIcon(R.drawable.restaurant_icon)
         }
 
-        // აპლიკაციის ჩართვისას პირდაპირ ჩავტვირთოთ HomeFragment
+
         if (savedInstanceState == null) {
             replaceFragment(HomeFragment())
         }
 
-        // მენიუს ღილაკებზე კლიკის მოსმენა (findViewById-ის გარეშე, ბაინდინგით!)
+
         binding.bottomNavigation.setOnItemSelectedListener { item ->
             when (item.itemId) {
                 R.id.nav_home -> {
@@ -46,7 +45,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    // ფუნქცია, რომელიც პასუხისმგებელია ფრაგმენტების ჩანაცვლებაზე კონტეინერში
+
     private fun replaceFragment(fragment: Fragment) {
         supportFragmentManager.beginTransaction()
             .replace(R.id.fragmentContainer, fragment)
